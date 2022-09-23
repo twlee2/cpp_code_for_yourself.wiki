@@ -1,7 +1,7 @@
 ```
 Author: twlee2
 Branch: guessing_game
-Commit: fa523a144bca34f46e25292c6c9959ef10212b3a
+Commit: e3baaa2df59bf58800925b7c3b1d61010d37808c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -29,7 +29,7 @@ I will generate a number and you will guess it!
 Please provide the smallest number:
 Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!'
+Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!''
 Expected output: 'Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
 Please provide the smallest number: 
@@ -45,7 +45,7 @@ I will generate a number and you will guess it!
 Please provide the smallest number:
 Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
+Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!'
 
 ```
 
@@ -66,7 +66,7 @@ Please provide the largest number:
 I've generated a number. Try to guess it!
 Please provide the next guess:Your number is too small. Try again!
 Please provide the next guess:Your number is too big. Try again!
-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!'
+Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!''
 Expected output: 'Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
 Please provide the smallest number: 
@@ -86,7 +86,7 @@ Please provide the largest number:
 I've generated a number. Try to guess it!
 Please provide the next guess:Your number is too small. Try again!
 Please provide the next guess:Your number is too big. Try again!
-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!
+Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!'
 
 ```
 
