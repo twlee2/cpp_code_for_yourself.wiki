@@ -1,7 +1,7 @@
 ```
 Author: twlee2
-Branch: guessing_game
-Commit: d00fafdea456497ff56fad2ab86ffc8a08f16e28
+Branch: fortune_teller
+Commit: 58ae5684b5437ba9c6722618cccc6b173e5a43b0
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
