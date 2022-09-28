@@ -1,7 +1,7 @@
 ```
 Author: twlee2
 Branch: guessing_game
-Commit: c778e9c11ea1c77899185fe9a83f9f1aa574fb10
+Commit: d00fafdea456497ff56fad2ab86ffc8a08f16e28
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -15,24 +15,6 @@ Commit: c778e9c11ea1c77899185fe9a83f9f1aa574fb10
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
-|  |  | Guess after some searching | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
-
-
-**`Status code`** 42
-
-**`stderr`**
-```css
-Timeout: command 'echo 1 1 0 2 1 | ./guessing_game' ran longer than 5.0 seconds
-```
-
-
---------
-
-</details>
-
+|  |  | Guess after some searching | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
